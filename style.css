@@ -1,0 +1,29 @@
+/* Styling our custom button to look native */
+.custom-radio-btn {
+  background-color: #f0f0f0; /* Matches the light grey theme */
+  border: 1px solid #ccc;
+  border-radius: 50%; /* Makes it a circle */
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.2s ease;
+  vertical-align: middle;
+  font-size: 12px;
+  color: #333;
+  padding: 0;
+}
+
+.custom-radio-btn:hover {
+  background-color: #e0e0e0;
+  border-color: #999;
+}
+
+/* Optional: Add an icon-like look using a character */
+.custom-radio-btn::before {
+  content: "★";
+  font-size: 16px;
+}
