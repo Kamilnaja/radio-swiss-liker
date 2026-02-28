@@ -4,6 +4,7 @@
   "version": "1.0",
   "description": "Save your favorite tracks from Radio Swiss Classic",
   "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://*.supabase.co/"],
   "action": {
     "default_popup": "popup.html",
     "default_icon": "icon.png"
